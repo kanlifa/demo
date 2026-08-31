@@ -1,0 +1,4 @@
+/home/kanlifa/Desktop/new/new_3/build/CMakeFiles/go.dir
+/home/kanlifa/Desktop/new/new_3/build/CMakeFiles/calibrate.dir
+/home/kanlifa/Desktop/new/new_3/build/CMakeFiles/edit_cache.dir
+/home/kanlifa/Desktop/new/new_3/build/CMakeFiles/rebuild_cache.dir
